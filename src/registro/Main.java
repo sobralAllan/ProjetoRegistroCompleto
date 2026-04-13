@@ -5,7 +5,14 @@ public class Main {
 		// TODO Auto-generated method stub
 		ControlPessoa pessoa = new ControlPessoa();
 		//pessoa.entradaDeDados();
-		pessoa.entradaDeDadosTela();
+		
+		//pessoa.cadastrar();
+		//pessoa.ConsultarBanco();
+		pessoa.atualizar();
+		pessoa.ConsultarBanco();
+		//pessoa.excluir();
+		//pessoa.ConsultarBanco();
+		
 		//pessoa.imprimir();
 	}//fim do static void main
 }//fim da classe

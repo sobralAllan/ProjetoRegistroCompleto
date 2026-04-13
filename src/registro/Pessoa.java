@@ -1,9 +1,7 @@
 package registro;
 import java.time.LocalDate;
 
-
 public class Pessoa {
-	
 	private int codigo;
 	private String nome;
 	private LocalDate dtNascimento;
@@ -12,7 +10,7 @@ public class Pessoa {
 		this.codigo = 0;
 		this.nome   = "";
 		this.dtNascimento = LocalDate.now();//Instância de datahora
-	}//fim da classe Pessoa
+	}//fim do construtor padrão
 	
 	public Pessoa(int codigo, String nome, LocalDate dtNascimento) {
 		setCodigo(codigo);
@@ -47,8 +45,4 @@ public class Pessoa {
 	public String imprimir() {
 		return "\nCódigo: " + getCodigo() +"\nNome: " + getNome() + "\nData de Nascimento: " + getDtNascimento(); 
 	}//fim do método
-	
-	
-	
-	
 }//fim da classe
